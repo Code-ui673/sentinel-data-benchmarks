@@ -1,0 +1,94 @@
+table,field,type,unit,description,source_field
+cohort,ecg_id,int32,,Unique ECG identifier.,ptbxl_database.ecg_id
+cohort,patient_id,int32,,Pseudonymous patient grouping key.,ptbxl_database.patient_id
+cohort,age,double,years,"Age as released, including upstream masking values in the 300s.",ptbxl_database.age
+cohort,sex,string,,"Recorded sex, mapped from 0 to M and 1 to F.",ptbxl_database.sex
+cohort,height_cm,double,cm,"Height as released, with source nulls.",ptbxl_database.height
+cohort,weight_kg,double,kg,"Weight as released, with source nulls.",ptbxl_database.weight
+cohort,recording_date,timestamp[us],,Source timestamp shifted per patient.,ptbxl_database.recording_date
+cohort,device,string,,Recording device as released.,ptbxl_database.device
+cohort,superclass,list<string>,,Sorted retained diagnostic superclasses.,ptbxl_database.scp_codes; scp_statements.diagnostic_class
+cohort,diagnostic_class,list<string>,,Sorted retained diagnostic subclasses.,ptbxl_database.scp_codes; scp_statements.diagnostic_subclass
+cohort,strat_fold,int8,,"Official patient-grouped fold, 1 through 10.",ptbxl_database.strat_fold
+cohort,split,string,,"Train 1-8, val 9, test 10.",ptbxl_database.strat_fold
+cohort,signal_quality,string,,Low for source noise flags or incomplete feature extraction; otherwise reflects human validation.,ptbxl_database.validated_by_human; ptbxl_database noise flags; features
+features,ecg_id,int32,,Unique ECG identifier.,ptbxl_database.ecg_id
+features,heart_rate_mean,double,bpm,Mean instantaneous rate across successive detected peaks.,records100; calibrated WFDB waveform
+features,heart_rate_std,double,bpm,Sample standard deviation of instantaneous rate.,records100; calibrated WFDB waveform
+features,rr_mean,double,ms,Mean interval between successive detected peaks.,records100; calibrated WFDB waveform
+features,rr_std,double,ms,Sample standard deviation of successive RR intervals.,records100; calibrated WFDB waveform
+features,hrv_sdnn,double,ms,Short-record SDNN proxy. Uses detected RR without ectopy removal.,records100; calibrated WFDB waveform
+features,hrv_rmssd,double,ms,"Square root of mean squared successive RR differences, unedited.",records100; calibrated WFDB waveform
+features,pr_interval,double,ms,Median from detected P onset to QRS onset.,records100; calibrated WFDB waveform
+features,qrs_duration,double,ms,Median from detected QRS onset to offset.,records100; calibrated WFDB waveform
+features,qt_interval,double,ms,Median from detected QRS onset to T offset.,records100; calibrated WFDB waveform
+features,qtc_bazett,double,ms,Median QT divided by square root of mean RR in seconds.,records100; calibrated WFDB waveform
+features,qrs_axis,double,deg,Frontal atan2 of net QRS amplitude in aVF versus lead I.,records100; calibrated WFDB waveform
+features,signal_snr,double,dB,Reference lead QRS template to across-beat residual RMS ratio.,records100; calibrated WFDB waveform
+features,n_beats_detected,int16,count,Count of QRS fiducials located on the reference lead.,records100; calibrated WFDB waveform
+features,r_amp_i,double,mV,"I: positive QRS maximum above local baseline, or zero.",records100; calibrated WFDB waveform
+features,s_amp_i,double,mV,"I: minimum deflection after R, or zero.",records100; calibrated WFDB waveform
+features,t_amp_i,double,mV,I: signed largest T-window deflection.,records100; calibrated WFDB waveform
+features,st_level_i,double,mV,I: baseline-relative amplitude 60 ms after QRS offset.,records100; calibrated WFDB waveform
+features,q_wave_present_i,bool,,I: detectable negative deflection preceding R; amplitude rule only.,records100; calibrated WFDB waveform
+features,r_amp_ii,double,mV,"II: positive QRS maximum above local baseline, or zero.",records100; calibrated WFDB waveform
+features,s_amp_ii,double,mV,"II: minimum deflection after R, or zero.",records100; calibrated WFDB waveform
+features,t_amp_ii,double,mV,II: signed largest T-window deflection.,records100; calibrated WFDB waveform
+features,st_level_ii,double,mV,II: baseline-relative amplitude 60 ms after QRS offset.,records100; calibrated WFDB waveform
+features,q_wave_present_ii,bool,,II: detectable negative deflection preceding R; amplitude rule only.,records100; calibrated WFDB waveform
+features,r_amp_iii,double,mV,"III: positive QRS maximum above local baseline, or zero.",records100; calibrated WFDB waveform
+features,s_amp_iii,double,mV,"III: minimum deflection after R, or zero.",records100; calibrated WFDB waveform
+features,t_amp_iii,double,mV,III: signed largest T-window deflection.,records100; calibrated WFDB waveform
+features,st_level_iii,double,mV,III: baseline-relative amplitude 60 ms after QRS offset.,records100; calibrated WFDB waveform
+features,q_wave_present_iii,bool,,III: detectable negative deflection preceding R; amplitude rule only.,records100; calibrated WFDB waveform
+features,r_amp_avr,double,mV,"AVR: positive QRS maximum above local baseline, or zero.",records100; calibrated WFDB waveform
+features,s_amp_avr,double,mV,"AVR: minimum deflection after R, or zero.",records100; calibrated WFDB waveform
+features,t_amp_avr,double,mV,AVR: signed largest T-window deflection.,records100; calibrated WFDB waveform
+features,st_level_avr,double,mV,AVR: baseline-relative amplitude 60 ms after QRS offset.,records100; calibrated WFDB waveform
+features,q_wave_present_avr,bool,,AVR: detectable negative deflection preceding R; amplitude rule only.,records100; calibrated WFDB waveform
+features,r_amp_avl,double,mV,"AVL: positive QRS maximum above local baseline, or zero.",records100; calibrated WFDB waveform
+features,s_amp_avl,double,mV,"AVL: minimum deflection after R, or zero.",records100; calibrated WFDB waveform
+features,t_amp_avl,double,mV,AVL: signed largest T-window deflection.,records100; calibrated WFDB waveform
+features,st_level_avl,double,mV,AVL: baseline-relative amplitude 60 ms after QRS offset.,records100; calibrated WFDB waveform
+features,q_wave_present_avl,bool,,AVL: detectable negative deflection preceding R; amplitude rule only.,records100; calibrated WFDB waveform
+features,r_amp_avf,double,mV,"AVF: positive QRS maximum above local baseline, or zero.",records100; calibrated WFDB waveform
+features,s_amp_avf,double,mV,"AVF: minimum deflection after R, or zero.",records100; calibrated WFDB waveform
+features,t_amp_avf,double,mV,AVF: signed largest T-window deflection.,records100; calibrated WFDB waveform
+features,st_level_avf,double,mV,AVF: baseline-relative amplitude 60 ms after QRS offset.,records100; calibrated WFDB waveform
+features,q_wave_present_avf,bool,,AVF: detectable negative deflection preceding R; amplitude rule only.,records100; calibrated WFDB waveform
+features,r_amp_v1,double,mV,"V1: positive QRS maximum above local baseline, or zero.",records100; calibrated WFDB waveform
+features,s_amp_v1,double,mV,"V1: minimum deflection after R, or zero.",records100; calibrated WFDB waveform
+features,t_amp_v1,double,mV,V1: signed largest T-window deflection.,records100; calibrated WFDB waveform
+features,st_level_v1,double,mV,V1: baseline-relative amplitude 60 ms after QRS offset.,records100; calibrated WFDB waveform
+features,q_wave_present_v1,bool,,V1: detectable negative deflection preceding R; amplitude rule only.,records100; calibrated WFDB waveform
+features,r_amp_v2,double,mV,"V2: positive QRS maximum above local baseline, or zero.",records100; calibrated WFDB waveform
+features,s_amp_v2,double,mV,"V2: minimum deflection after R, or zero.",records100; calibrated WFDB waveform
+features,t_amp_v2,double,mV,V2: signed largest T-window deflection.,records100; calibrated WFDB waveform
+features,st_level_v2,double,mV,V2: baseline-relative amplitude 60 ms after QRS offset.,records100; calibrated WFDB waveform
+features,q_wave_present_v2,bool,,V2: detectable negative deflection preceding R; amplitude rule only.,records100; calibrated WFDB waveform
+features,r_amp_v3,double,mV,"V3: positive QRS maximum above local baseline, or zero.",records100; calibrated WFDB waveform
+features,s_amp_v3,double,mV,"V3: minimum deflection after R, or zero.",records100; calibrated WFDB waveform
+features,t_amp_v3,double,mV,V3: signed largest T-window deflection.,records100; calibrated WFDB waveform
+features,st_level_v3,double,mV,V3: baseline-relative amplitude 60 ms after QRS offset.,records100; calibrated WFDB waveform
+features,q_wave_present_v3,bool,,V3: detectable negative deflection preceding R; amplitude rule only.,records100; calibrated WFDB waveform
+features,r_amp_v4,double,mV,"V4: positive QRS maximum above local baseline, or zero.",records100; calibrated WFDB waveform
+features,s_amp_v4,double,mV,"V4: minimum deflection after R, or zero.",records100; calibrated WFDB waveform
+features,t_amp_v4,double,mV,V4: signed largest T-window deflection.,records100; calibrated WFDB waveform
+features,st_level_v4,double,mV,V4: baseline-relative amplitude 60 ms after QRS offset.,records100; calibrated WFDB waveform
+features,q_wave_present_v4,bool,,V4: detectable negative deflection preceding R; amplitude rule only.,records100; calibrated WFDB waveform
+features,r_amp_v5,double,mV,"V5: positive QRS maximum above local baseline, or zero.",records100; calibrated WFDB waveform
+features,s_amp_v5,double,mV,"V5: minimum deflection after R, or zero.",records100; calibrated WFDB waveform
+features,t_amp_v5,double,mV,V5: signed largest T-window deflection.,records100; calibrated WFDB waveform
+features,st_level_v5,double,mV,V5: baseline-relative amplitude 60 ms after QRS offset.,records100; calibrated WFDB waveform
+features,q_wave_present_v5,bool,,V5: detectable negative deflection preceding R; amplitude rule only.,records100; calibrated WFDB waveform
+features,r_amp_v6,double,mV,"V6: positive QRS maximum above local baseline, or zero.",records100; calibrated WFDB waveform
+features,s_amp_v6,double,mV,"V6: minimum deflection after R, or zero.",records100; calibrated WFDB waveform
+features,t_amp_v6,double,mV,V6: signed largest T-window deflection.,records100; calibrated WFDB waveform
+features,st_level_v6,double,mV,V6: baseline-relative amplitude 60 ms after QRS offset.,records100; calibrated WFDB waveform
+features,q_wave_present_v6,bool,,V6: detectable negative deflection preceding R; amplitude rule only.,records100; calibrated WFDB waveform
+labels_binary,ecg_id,int32,,Unique ECG identifier.,ptbxl_database.ecg_id
+labels_binary,NORM,uint8,,NORM positive diagnostic superclass flag (0 or 1).,ptbxl_database.scp_codes; scp_statements.diagnostic_class
+labels_binary,MI,uint8,,MI positive diagnostic superclass flag (0 or 1).,ptbxl_database.scp_codes; scp_statements.diagnostic_class
+labels_binary,STTC,uint8,,STTC positive diagnostic superclass flag (0 or 1).,ptbxl_database.scp_codes; scp_statements.diagnostic_class
+labels_binary,CD,uint8,,CD positive diagnostic superclass flag (0 or 1).,ptbxl_database.scp_codes; scp_statements.diagnostic_class
+labels_binary,HYP,uint8,,HYP positive diagnostic superclass flag (0 or 1).,ptbxl_database.scp_codes; scp_statements.diagnostic_class

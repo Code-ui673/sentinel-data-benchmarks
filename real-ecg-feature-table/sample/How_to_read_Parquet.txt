@@ -1,0 +1,16 @@
+PTB-XL FEATURE COHORT
+Reading the tables
+
+This slice contains 100 original records from each official fold.
+
+Run from the directory containing the Parquet tables:
+
+    python -m pip install pandas pyarrow
+    python -c "import pandas as p; print(p.read_parquet('cohort.parquet').dtypes)"
+
+Use pandas.read_parquet for features.parquet and labels_binary.parquet too.
+Join by ecg_id with validate="one_to_one". Use patient_id for patient grouping.
+
+Choose Parquet for lists, timestamps, integer widths and nullable measurements.
+With CSV, read diagnostic arrays as JSON and interpret empty cells as nulls.
+An empty diagnostic array is valid. It means no positive label was retained.

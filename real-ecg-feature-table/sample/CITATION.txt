@@ -1,0 +1,17 @@
+PTB-XL FEATURE COHORT
+Source attribution and references
+
+Based on PTB-XL, a large publicly available electrocardiography dataset (v1.0.3), by Patrick Wagner, Nils Strodthoff, Ralf-Dieter Bousseljot, Wojciech Samek and Tobias Schaeffter. PhysioNet, 2022. https://doi.org/10.13026/kfzx-aw45
+
+Original publication: Wagner P, Strodthoff N, Bousseljot RD, Kreiseler D, Lunze FI, Samek W, Schaeffter T. Scientific Data, 2020. https://doi.org/10.1038/s41597-020-0495-6
+
+PhysioNet citations:
+Goldberger AL et al. Circulation, 2000. https://doi.org/10.1161/01.CIR.101.23.e215
+Pollard T, Moody BE, Lehman L, Gow B, Fernandes C, Xie C, Johnson A, Mark RG, Heldt T. Nature Health, 2026. https://doi.org/10.1038/s44360-026-00096-z
+
+Source files are available under Creative Commons Attribution 4.0 International:
+https://creativecommons.org/licenses/by/4.0/
+
+Changes: calibrated measurements were extracted from the original 100 Hz waveforms; metadata was selected and normalized; positive-confidence diagnostic codes were aggregated into multilabel targets. The prepared tables are offered under CC BY 4.0. Source authors and PhysioNet do not endorse this edition.
+
+https://physionet.org/content/ptb-xl/1.0.3/
