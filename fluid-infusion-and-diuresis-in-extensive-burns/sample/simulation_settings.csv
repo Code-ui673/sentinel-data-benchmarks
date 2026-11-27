@@ -1,0 +1,29 @@
+parameter,value,unit,reason
+population_size,10000,patients,Finite adult scenario library
+seed,170017,integer,Reproducibility
+tbsa_grid,20|30|40|50|60,percent body surface,"Uniform scenario coverage, not prevalence"
+depth_grid,0.2|0.5|0.8,fraction of burned area,Full-thickness share sensitivity grid
+gamma_grid,0.8|1.0|1.2,dimensionless,Timing-allocation sensitivity
+hours,0:1:48,hours,49 common timestamps
+fluid_individual_distribution,"positive-truncated Normal(5.2,1.1^2)",mL/kg/%TBSA,"Design mapping from aggregate source anchors, not measured individual distribution"
+urine_subject_distribution,"positive-truncated Normal(1.2,0.5^2)",mL/kg/hour,Design mapping from aggregate source anchors
+urine_noise_sd,0.12,mL/kg/hour,Within-subject synthetic variation
+urine_floor,0.01,mL/kg/hour,Positive numerical floor
+fluid_horizon,24,hours,First-day cumulative quantity carried forward at later timestamps
+leak_shape,A*sin(pi*t/96),relative state,Reference curve without causal fluid coupling
+leak_amplitude,1,dimensionless,Default relative amplitude
+target_intercept,-2.1,logit units,Synthetic label difficulty
+target_fluid_coefficient,0.45,logit per normalized fluid unit,Synthetic label dependence
+target_urine_coefficient,-0.8,logit per normalized urine unit,Synthetic label dependence
+target_depth_coefficient,1.0,logit per depth fraction,Synthetic label dependence
+target_depth_centre,0.5,fraction,Synthetic label centre
+target_noise_sd,0.9,logit units,Unobserved label variation
+target_draw,Bernoulli(sigmoid(z)),binary,"Stochastic target, not incidence simulator"
+early_window_end,12,hours,Prediction feature cutoff
+test_fraction,0.25,fraction,Patient-disjoint holdout
+cv_folds,5,count,Fixed supplementary evaluation
+max_iter,500,iterations,Logistic regression solver cap
+accuracy_threshold,0.5,probability,Fixed decision cutoff
+grid_steps,1|0.5|0.25,hours,Analytical shared-time comparison
+profile_review,5.2|1.1,mean|SD,Default aggregate-anchor sensitivity profile
+profile_independent_cohort,6.7|2.8,mean|SD,"Separate source-context sensitivity profile, not pooled"

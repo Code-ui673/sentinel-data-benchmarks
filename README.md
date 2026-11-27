@@ -22,6 +22,7 @@ Each dataset lives in its own folder: a free row-level sample, the exact validat
 | Beta-Lactam ICU Dosing Cohort | [`betalactam-icu-dosing-cohort/`](betalactam-icu-dosing-cohort/) | [sentineldata.com.ua/dataset/betalactam-icu-dosing-cohort](https://sentineldata.com.ua/dataset/betalactam-icu-dosing-cohort) |
 | Combat Amputation and Prosthetic Rehabilitation (CAPR) | [`capr-combat-amputation-prosthetic-rehabilitation/`](capr-combat-amputation-prosthetic-rehabilitation/) | [sentineldata.com.ua/dataset/capr-combat-amputation-prosthetic-rehabilitation](https://sentineldata.com.ua/dataset/capr-combat-amputation-prosthetic-rehabilitation) |
 | Real ECG Feature Table | [`real-ecg-feature-table/`](real-ecg-feature-table/) | [sentineldata.com.ua/dataset/real-ecg-feature-table](https://sentineldata.com.ua/dataset/real-ecg-feature-table) |
+| Fluid infusion and diuresis in extensive burns | [`fluid-infusion-and-diuresis-in-extensive-burns/`](fluid-infusion-and-diuresis-in-extensive-burns/) | [sentineldata.com.ua/dataset/fluid-infusion-and-diuresis-in-extensive-burns](https://sentineldata.com.ua/dataset/fluid-infusion-and-diuresis-in-extensive-burns) |
 
 ## Status
 

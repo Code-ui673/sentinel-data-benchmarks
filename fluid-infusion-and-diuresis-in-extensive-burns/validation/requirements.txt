@@ -1,0 +1,6 @@
+# Versions used to run notebook/validate_sample.ipynb
+pandas==3.0.5
+numpy==2.5.3
+scikit-learn==1.9.1
+# The benchmark script itself documents Python 3.11.9, numpy 2.3.5, pandas 2.2.3, scikit-learn 1.8.0 (and threadpoolctl).
+# It also needs the reference_generator module of the full delivery, which is not part of this folder.

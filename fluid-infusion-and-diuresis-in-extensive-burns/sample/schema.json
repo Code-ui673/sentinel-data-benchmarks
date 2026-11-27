@@ -1,0 +1,127 @@
+{
+  "format": "CSV",
+  "encoding": "UTF-8",
+  "delimiter": ",",
+  "decimal": ".",
+  "newline": "LF",
+  "logical_types_required": true,
+  "tables": {
+    "patients": {
+      "role": "scenario descriptors, allowed baseline predictors",
+      "primary_key": [
+        "patient_id"
+      ],
+      "columns": {
+        "patient_id": {
+          "type": "string",
+          "unit": "identifier",
+          "description": "Synthetic patient linkage key."
+        },
+        "tbsa_percent": {
+          "type": "float64",
+          "unit": "% body surface",
+          "description": "Burned share of total body surface; values 20, 30, 40, 50 or 60."
+        },
+        "full_thickness_fraction": {
+          "type": "float64",
+          "unit": "fraction of burned area",
+          "description": "Share of burned area assigned full-thickness injury; values 0.2, 0.5 or 0.8."
+        }
+      }
+    },
+    "observed_hourly": {
+      "role": "observed predictor channels; restrict to early window for benchmark",
+      "primary_key": [
+        "patient_id",
+        "hour"
+      ],
+      "columns": {
+        "patient_id": {
+          "type": "string",
+          "unit": "identifier",
+          "description": "Patient linkage key."
+        },
+        "hour": {
+          "type": "int16",
+          "unit": "hours since scenario start",
+          "description": "Integer times from 0 through 48 inclusive."
+        },
+        "fluid_cumulative_norm_ml_kg_pct": {
+          "type": "float64",
+          "unit": "mL/kg/%TBSA",
+          "description": "Cumulative first-day fluid quantity. At hours 24-48 this carries forward the hour-24 value; it is not second-day administered fluid."
+        },
+        "urine_output_ml_kg_h": {
+          "type": "float64",
+          "unit": "mL/kg/hour",
+          "description": "Hourly synthetic urine-output observation, with controlled within-patient variation."
+        }
+      }
+    },
+    "truth_hourly": {
+      "role": "reference state, excluded from predictors",
+      "primary_key": [
+        "patient_id",
+        "hour"
+      ],
+      "columns": {
+        "patient_id": {
+          "type": "string",
+          "unit": "identifier",
+          "description": "Patient linkage key."
+        },
+        "hour": {
+          "type": "int16",
+          "unit": "hours since scenario start",
+          "description": "Integer times from 0 through 48 inclusive."
+        },
+        "capillary_leak_state": {
+          "type": "float64",
+          "unit": "relative 0 to 1",
+          "description": "Dimensionless reference curve; not a permeability measurement. It is uncoupled from observed fluid, urine and the target."
+        }
+      }
+    },
+    "truth_patient": {
+      "role": "known construction parameters, excluded from predictors",
+      "primary_key": [
+        "patient_id"
+      ],
+      "columns": {
+        "patient_id": {
+          "type": "string",
+          "unit": "identifier",
+          "description": "Patient linkage key."
+        },
+        "fluid_need_24h_norm_ml_kg_pct": {
+          "type": "float64",
+          "unit": "mL/kg/%TBSA",
+          "description": "Known generated first-day fluid total used to construct the observed trajectory; not an individually optimized treatment volume."
+        },
+        "trajectory_gamma": {
+          "type": "float64",
+          "unit": "dimensionless",
+          "description": "Known temporal allocation exponent, chosen from 0.8, 1.0 and 1.2."
+        }
+      }
+    },
+    "labels": {
+      "role": "separate benchmark target",
+      "primary_key": [
+        "patient_id"
+      ],
+      "columns": {
+        "patient_id": {
+          "type": "string",
+          "unit": "identifier",
+          "description": "Patient linkage key."
+        },
+        "synthetic_aki_risk_label": {
+          "type": "int8",
+          "unit": "binary target",
+          "description": "Separate stochastic kidney-injury benchmark label from the documented simulation rule; no clinical event time is assigned."
+        }
+      }
+    }
+  }
+}

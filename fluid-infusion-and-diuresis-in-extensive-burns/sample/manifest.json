@@ -1,0 +1,84 @@
+{
+  "files": [
+    {
+      "path": "create_sample.py",
+      "bytes": 884,
+      "sha256": "8293fc6805dd1fb730ea219436599426fd459711f177d50e324269604675b132"
+    },
+    {
+      "path": "CSV_README.txt",
+      "bytes": 1668,
+      "sha256": "7b17667a9fea243be98e4732347faf5925b3c56502e16d957a980873342275df"
+    },
+    {
+      "path": "dataset_manifest.csv",
+      "bytes": 463,
+      "sha256": "09c7fd35937813c075b7a0ea4285a6de974339079e0fe3b7b1b9ad1aa931070a"
+    },
+    {
+      "path": "labels.csv",
+      "bytes": 3636,
+      "sha256": "fe0050b6916a6645d4d6d7c5dd04cbfb7643797a3f9340ae7783191b5a8ea6a0"
+    },
+    {
+      "path": "observed_hourly.csv",
+      "bytes": 744561,
+      "sha256": "3c1a3a9a06c892997243f74f6c96169137a1094a5cf0236a1c41bc307dca8aeb"
+    },
+    {
+      "path": "parameter_sources.csv",
+      "bytes": 3581,
+      "sha256": "8c019213f2f2a580a18cd60b346412e9aadc027e480cc9f0b6716c4b94bb04be"
+    },
+    {
+      "path": "patients.csv",
+      "bytes": 8156,
+      "sha256": "3a1005e631c0a3f9e379ebf16e20163b37f6dfec32e6339c3902bab8ee5ef2c2"
+    },
+    {
+      "path": "references.csv",
+      "bytes": 3117,
+      "sha256": "feecb158122e7d4ba402f86edf2264c18abc95c67afe4083d86e0c74c603ea29"
+    },
+    {
+      "path": "sample_passport_EN.pdf",
+      "bytes": 83511,
+      "sha256": "1abd29eeeda74d4792607579865a7743684275d1ce9ffe9cd5a433395f976fd1"
+    },
+    {
+      "path": "sample_passport_RU.pdf",
+      "bytes": 102039,
+      "sha256": "02f216a4aa58dbd01e35f31a73d61674f16edfcfe91046b43a49b7034365ebfd"
+    },
+    {
+      "path": "schema.json",
+      "bytes": 4025,
+      "sha256": "ca9fd09b8a54205456e1916472579b8693b18da9a3be3a6a081fda7d2e8b8c21"
+    },
+    {
+      "path": "simulation_settings.csv",
+      "bytes": 2102,
+      "sha256": "1d24488fe970cac36dc4ab797a7ef375abcbf7e90df206ce2ffa037062e735e4"
+    },
+    {
+      "path": "technical_description.md",
+      "bytes": 4129,
+      "sha256": "119a11dee2a90cd5881c16e8c14bac3ee9bdb4658c38763fd913a67952c7a78d"
+    },
+    {
+      "path": "truth_hourly.csv",
+      "bytes": 471637,
+      "sha256": "6035a0d8ddb1abad5798d6cf0c16ff6b5d31f80d22643a7928a524d41cfe6f38"
+    },
+    {
+      "path": "truth_patient.csv",
+      "bytes": 11341,
+      "sha256": "c746bb8761d279594e43dc6131a8d10fb47323efa71c65659110d75868086bc7"
+    }
+  ],
+  "self_excluded": true,
+  "format": "CSV",
+  "patients": 300,
+  "time_points": 49,
+  "table_count": 5
+}

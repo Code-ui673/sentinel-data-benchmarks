@@ -1,0 +1,2 @@
+kind,train_seed,heldout_labels_unchanged,roc_auc,average_precision
+training_label_permutation,170018,True,0.43719237616504347,0.13000667244400704
