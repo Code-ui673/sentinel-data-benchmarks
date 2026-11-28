@@ -1,0 +1,69 @@
+{
+  "files": [
+    {
+      "path": "create_subset.py",
+      "bytes": 816,
+      "sha256": "aefb75aa894bbf9ee240761b0227a7411d190cf73f9fe0073a1b8f53a26ac1f6"
+    },
+    {
+      "path": "CSV_README.txt",
+      "bytes": 1302,
+      "sha256": "3b5c488ff9da9755813eb48c497f8e6f6c9eaad19d5583e11b46f22ce27622c7"
+    },
+    {
+      "path": "engineering_assumptions.csv",
+      "bytes": 2542,
+      "sha256": "dfc2452a44ec9c0b535b7d2f8cdf833afc5ab136461f55f7e821f9916269b6be"
+    },
+    {
+      "path": "episodes.csv",
+      "bytes": 5957,
+      "sha256": "acf026206872a1ef90b24d9a506ae8b2f680801f00b2025140254793f29b8182"
+    },
+    {
+      "path": "labels.csv",
+      "bytes": 3626,
+      "sha256": "18455a4d89afeac5e432556ff15e2d5e36bd85feaaa41a24a0f8fe07d745c12d"
+    },
+    {
+      "path": "literature_registry.csv",
+      "bytes": 2213,
+      "sha256": "6d3785e4da906ee669c853ed4825258f748d9ca8b910c2bca674bf78b29d3411"
+    },
+    {
+      "path": "observed.csv",
+      "bytes": 96126,
+      "sha256": "bd4b702ae9e5f0d79669e15c3ed4c72fd08769a37df89fc0ab0d2746bf88cc76"
+    },
+    {
+      "path": "parameter_audit.csv",
+      "bytes": 3148,
+      "sha256": "8054208430082fbb06889d7617b29daf3ff5e848390c1168d8ecf0afbe30f12c"
+    },
+    {
+      "path": "sample_passport_EN.pdf",
+      "bytes": 381368,
+      "sha256": "ede511d4d98b2c3d1cec64986f93bbb9c02efc88cda7a220af791b710c487e69"
+    },
+    {
+      "path": "sample_passport_RU.pdf",
+      "bytes": 399896,
+      "sha256": "2f64342ae9b3301524a82971d93e255c1ffdf71584e404606a32e096e47394f1"
+    },
+    {
+      "path": "schema.json",
+      "bytes": 5590,
+      "sha256": "8e35b54ce4d66ecd44f2942a14f9fe3e69d9b0d2f0489005cce65da807b7dab7"
+    },
+    {
+      "path": "technical_description.md",
+      "bytes": 4348,
+      "sha256": "269d74d0fb555220a25c6ee377b9268f50c130df887c054ff8ecb141319c4309"
+    },
+    {
+      "path": "truth.csv",
+      "bytes": 112621,
+      "sha256": "b3aa67c91d57d5fad44532d51bfeed8bb5e73fcc8de18bfb57076be206415739"
+    }
+  ]
+}

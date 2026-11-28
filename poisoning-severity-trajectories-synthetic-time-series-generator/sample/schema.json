@@ -1,0 +1,147 @@
+{
+  "format": "CSV",
+  "encoding": "UTF-8",
+  "delimiter": ",",
+  "decimal": ".",
+  "newline": "LF",
+  "null_policy": "No missing fields allowed",
+  "csv_types": "Types are logical; CSV itself is untyped. Read using this schema.",
+  "tables": {
+    "episodes": {
+      "role": "scenario metadata, not predictors",
+      "primary_key": [
+        "episode_id"
+      ],
+      "columns": {
+        "episode_id": {
+          "type": "string",
+          "unit": "identifier",
+          "description": "Synthetic linkage key; contains no real patient identity.",
+          "provenance": "engineering design with source-backed domain vocabulary"
+        },
+        "initial_pss_grade": {
+          "type": "int8",
+          "unit": "ordinal grade",
+          "description": "Initial severity grade, sampled uniformly for scenario coverage; reserved for grouping and evaluation.",
+          "provenance": "engineering design with source-backed domain vocabulary"
+        },
+        "trajectory_class": {
+          "type": "category",
+          "unit": "engineering scenario",
+          "description": "Hidden engineering trajectory scenario; excluded from benchmark inputs.",
+          "provenance": "engineering design with source-backed domain vocabulary"
+        }
+      }
+    },
+    "observed": {
+      "role": "allowed observed input channels",
+      "primary_key": [
+        "episode_id",
+        "hour"
+      ],
+      "columns": {
+        "episode_id": {
+          "type": "string",
+          "unit": "identifier",
+          "description": "Synthetic linkage key; contains no real patient identity.",
+          "provenance": "engineering design with source-backed domain vocabulary"
+        },
+        "hour": {
+          "type": "int16",
+          "unit": "hours",
+          "description": "Elapsed observation time from start.",
+          "provenance": "engineering design with source-backed domain vocabulary"
+        },
+        "respiration_score": {
+          "type": "int8",
+          "unit": "dimensionless synthetic score",
+          "description": "Noisy observation channel on the shared 0 to 3 severity scale.",
+          "provenance": "engineering design with source-backed domain vocabulary"
+        },
+        "oxygenation_score": {
+          "type": "int8",
+          "unit": "dimensionless synthetic score",
+          "description": "Noisy observation channel on the shared 0 to 3 severity scale.",
+          "provenance": "engineering design with source-backed domain vocabulary"
+        },
+        "systolic_pressure_score": {
+          "type": "int8",
+          "unit": "dimensionless synthetic score",
+          "description": "Noisy observation channel on the shared 0 to 3 severity scale.",
+          "provenance": "engineering design with source-backed domain vocabulary"
+        },
+        "pulse_score": {
+          "type": "int8",
+          "unit": "dimensionless synthetic score",
+          "description": "Noisy observation channel on the shared 0 to 3 severity scale.",
+          "provenance": "engineering design with source-backed domain vocabulary"
+        },
+        "consciousness_score": {
+          "type": "int8",
+          "unit": "dimensionless synthetic score",
+          "description": "Noisy observation channel on the shared 0 to 3 severity scale.",
+          "provenance": "engineering design with source-backed domain vocabulary"
+        },
+        "temperature_score": {
+          "type": "int8",
+          "unit": "dimensionless synthetic score",
+          "description": "Noisy observation channel on the shared 0 to 3 severity scale.",
+          "provenance": "engineering design with source-backed domain vocabulary"
+        }
+      }
+    },
+    "truth": {
+      "role": "hidden synthetic truth, not predictors",
+      "primary_key": [
+        "episode_id",
+        "hour"
+      ],
+      "columns": {
+        "episode_id": {
+          "type": "string",
+          "unit": "identifier",
+          "description": "Synthetic linkage key; contains no real patient identity.",
+          "provenance": "engineering design with source-backed domain vocabulary"
+        },
+        "hour": {
+          "type": "int16",
+          "unit": "hours",
+          "description": "Elapsed observation time from start.",
+          "provenance": "engineering design with source-backed domain vocabulary"
+        },
+        "latent_severity": {
+          "type": "float64",
+          "unit": "dimensionless latent units",
+          "description": "Clipped hidden continuous synthetic severity.",
+          "provenance": "engineering design with source-backed domain vocabulary"
+        },
+        "pss_grade": {
+          "type": "int8",
+          "unit": "ordinal grade",
+          "description": "Rounded synthetic severity on the documented 0 to 3 scale.",
+          "provenance": "engineering design with source-backed domain vocabulary"
+        }
+      }
+    },
+    "labels": {
+      "role": "synthetic target, not predictors",
+      "primary_key": [
+        "episode_id"
+      ],
+      "columns": {
+        "episode_id": {
+          "type": "string",
+          "unit": "identifier",
+          "description": "Synthetic linkage key; contains no real patient identity.",
+          "provenance": "engineering design with source-backed domain vocabulary"
+        },
+        "adverse_course": {
+          "type": "int8",
+          "unit": "binary synthetic label",
+          "description": "Separate binary target for the documented prediction task.",
+          "provenance": "engineering design with source-backed domain vocabulary"
+        }
+      }
+    }
+  }
+}
