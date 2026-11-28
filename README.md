@@ -24,6 +24,7 @@ Each dataset lives in its own folder: a free row-level sample, the exact validat
 | Real ECG Feature Table | [`real-ecg-feature-table/`](real-ecg-feature-table/) | [sentineldata.com.ua/dataset/real-ecg-feature-table](https://sentineldata.com.ua/dataset/real-ecg-feature-table) |
 | Fluid infusion and diuresis in extensive burns | [`fluid-infusion-and-diuresis-in-extensive-burns/`](fluid-infusion-and-diuresis-in-extensive-burns/) | [sentineldata.com.ua/dataset/fluid-infusion-and-diuresis-in-extensive-burns](https://sentineldata.com.ua/dataset/fluid-infusion-and-diuresis-in-extensive-burns) |
 | Poisoning Severity Trajectories: Synthetic Time Series + Generator | [`poisoning-severity-trajectories-synthetic-time-series-generator/`](poisoning-severity-trajectories-synthetic-time-series-generator/) | [sentineldata.com.ua/dataset/poisoning-severity-trajectories-synthetic-time-series-generator](https://sentineldata.com.ua/dataset/poisoning-severity-trajectories-synthetic-time-series-generator) |
+| Psychiatric Relapse Digital Phenotype Trajectories: Synthetic Time Series + Generator | [`psychiatric-relapse-digital-phenotype-synthetic-time-series-generator/`](psychiatric-relapse-digital-phenotype-synthetic-time-series-generator/) | [sentineldata.com.ua/dataset/psychiatric-relapse-digital-phenotype-synthetic-time-series-generator](https://sentineldata.com.ua/dataset/psychiatric-relapse-digital-phenotype-synthetic-time-series-generator) |
 
 ## Status
 

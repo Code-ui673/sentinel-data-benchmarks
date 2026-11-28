@@ -1,0 +1,1 @@
+All CSV tables in this sample are row subsets of the full release. The 200 episode IDs comprise 100 case and 100 control episodes selected deterministically from the canonical patients table. Sample is free and contains full 180-day records for selected episodes.

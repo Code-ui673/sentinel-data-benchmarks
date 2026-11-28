@@ -1,0 +1,6 @@
+fold,roc_auc,n_train,n_test,seed,model,comparator_behavioral_auc,comparator_multimodal_auc
+1,0.8281799999999999,4000,1000,130013,logistic_regression,0.72,0.806
+2,0.8104439999999999,4000,1000,130013,logistic_regression,0.72,0.806
+3,0.831256,4000,1000,130013,logistic_regression,0.72,0.806
+4,0.7894239999999999,4000,1000,130013,logistic_regression,0.72,0.806
+5,0.796284,4000,1000,130013,logistic_regression,0.72,0.806

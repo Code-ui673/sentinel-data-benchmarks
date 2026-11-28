@@ -1,0 +1,32 @@
+{
+  "format": "CSV",
+  "edition": "1.0",
+  "files": [
+    {
+      "name": "labels_daily.csv",
+      "sha256": "863077d378b29621447e42888859f9057ea8256a97cd636c8a99710cc69b9646",
+      "bytes": 554034
+    },
+    {
+      "name": "observed_daily.csv",
+      "sha256": "e2d5e563c38b86bcc19d0f4fcdab4c7d7ad36f6c5095e8f9f2194a0cd0e91c07",
+      "bytes": 4031742
+    },
+    {
+      "name": "patients.csv",
+      "sha256": "1841d35567881aa6d371cda6ce2482843a213d8841744faa8d9c2e7e7fe54432",
+      "bytes": 4126
+    },
+    {
+      "name": "truth_daily.csv",
+      "sha256": "857fd9026fec1587f4cd867250529cb95899a1a5e4282ca5194a50889b5680ca",
+      "bytes": 662239
+    },
+    {
+      "name": "truth_relapse.csv",
+      "sha256": "7b29df71183f4ed87024a3b52383ee826fbc48d7addf2e99a4bda1c86678732b",
+      "bytes": 1404
+    }
+  ],
+  "source_episodes": 200
+}
