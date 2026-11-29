@@ -1,7 +1,7 @@
 # Coverage Priority & Recovery Timeline — free sample
 
 > **This repository folder contains the technical documentation, validation code and a free evaluation sample (300 of 6,000 claims) — not the full dataset.**
-> **Full dataset:** **[sentineldata.com.ua/dataset/coverage-priority-recovery-timeline](https://sentineldata.com.ua/dataset/coverage-priority-recovery-timeline)**
+> **Full dataset:** **[sentineldata.com.ua/dataset/coverage-priority-recovery-timeline](https://sentineldata.com.ua/dataset/coverage-priority-recovery-timeline?utm_source=github&utm_medium=readme&utm_campaign=coverage-priority-recovery-timeline)**
 
 A synthetic COB dataset of 6,000 claims and 2,183 patients: seven linked tables, a hidden answer key flagging 2,100 wrong-order adjudications across six error scenarios, and a Medicare recovery chain with 13 sourced CMS interest rates.
 
@@ -197,7 +197,7 @@ Figures computed on the sample are **not** a benchmark of the dataset and should
 
 ## Licensing
 
-This free sample (data, script and notebook) is released under **CC BY-NC 4.0**: non-commercial use is permitted with attribution. The full dataset is sold under a commercial research license; see the [dataset page](https://sentineldata.com.ua/dataset/coverage-priority-recovery-timeline) and the [licence terms](https://sentineldata.com.ua/dataset-license).
+This free sample (data, script and notebook) is released under **CC BY-NC 4.0**: non-commercial use is permitted with attribution. The full dataset is sold under a commercial research license; see the [dataset page](https://sentineldata.com.ua/dataset/coverage-priority-recovery-timeline?utm_source=github&utm_medium=readme&utm_campaign=coverage-priority-recovery-timeline) and the [licence terms](https://sentineldata.com.ua/dataset-license).
 
 ## Citation
 
@@ -205,6 +205,6 @@ This free sample (data, script and notebook) is released under **CC BY-NC 4.0**:
 
 ## Links
 
-- Full dataset and passport: https://sentineldata.com.ua/dataset/coverage-priority-recovery-timeline
+- Full dataset and passport: https://sentineldata.com.ua/dataset/coverage-priority-recovery-timeline?utm_source=github&utm_medium=readme&utm_campaign=coverage-priority-recovery-timeline
 - Zenodo record (DOI): https://doi.org/10.5281/zenodo.24141460
 - Figshare: https://doi.org/10.6084/m9.figshare.34983808.v1

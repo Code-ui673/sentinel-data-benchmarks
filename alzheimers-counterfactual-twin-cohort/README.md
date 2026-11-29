@@ -1,7 +1,7 @@
 # Alzheimer's Counterfactual Twin Cohort — free sample
 
 > **This folder contains the technical documentation, the validation code and a free evaluation sample (500 of 10,000 people) — not the full dataset.**
-> **Full dataset (10,000 people, 27 scenarios, 12 linked tables):** **[sentineldata.com.ua/dataset/alzheimers-counterfactual-twin-cohort](https://sentineldata.com.ua/dataset/alzheimers-counterfactual-twin-cohort)**
+> **Full dataset (10,000 people, 27 scenarios, 12 linked tables):** **[sentineldata.com.ua/dataset/alzheimers-counterfactual-twin-cohort](https://sentineldata.com.ua/dataset/alzheimers-counterfactual-twin-cohort?utm_source=github&utm_medium=readme&utm_campaign=alzheimers-counterfactual-twin-cohort)**
 
 Ten thousand synthetic people, aged 50 to 75 at entry, followed for up to 25 years through the course of Alzheimer's disease. Every person is lived **27 times**: once untreated, and 26 more times under different medical strategies, with the same body and the same random numbers every time. The effect of any strategy on one person is therefore a subtraction of two of that person's own trajectories, which real studies can never provide. The hidden truth (amyloid, tau, inflammation, clearance, damage, every quarter) is stored next to the noisy clinical record, so you train on what a clinic would see and score against what actually happened.
 
@@ -82,11 +82,11 @@ python validation/benchmark_script.py --data sample --out benchmark_results_samp
 - Scenarios S25 and S26 asked for shares that would push some person's total effect above 1; an admissibility rule reduces them, so they equal S23 and S24 (flagged in the `scenarios` table).
 - The subtype-matched world (W4) is an experimental condition that no trial has tested.
 - None of the six sealed predictions matched within tolerance (see `validation/prediction_results.csv`).
-- Full list: the [dataset page](https://sentineldata.com.ua/dataset/alzheimers-counterfactual-twin-cohort), section on limitations, and the validation report.
+- Full list: the [dataset page](https://sentineldata.com.ua/dataset/alzheimers-counterfactual-twin-cohort?utm_source=github&utm_medium=readme&utm_campaign=alzheimers-counterfactual-twin-cohort), section on limitations, and the validation report.
 
 ## Licensing
 
-This free sample (data, script and notebook) is released under **CC BY-NC 4.0**: non-commercial use permitted with attribution. The full 10,000-person dataset is sold under a commercial research license; see the [dataset page](https://sentineldata.com.ua/dataset/alzheimers-counterfactual-twin-cohort) and the [licence terms](https://sentineldata.com.ua/dataset-license).
+This free sample (data, script and notebook) is released under **CC BY-NC 4.0**: non-commercial use permitted with attribution. The full 10,000-person dataset is sold under a commercial research license; see the [dataset page](https://sentineldata.com.ua/dataset/alzheimers-counterfactual-twin-cohort?utm_source=github&utm_medium=readme&utm_campaign=alzheimers-counterfactual-twin-cohort) and the [licence terms](https://sentineldata.com.ua/dataset-license).
 
 ## Citation
 
@@ -94,7 +94,7 @@ This free sample (data, script and notebook) is released under **CC BY-NC 4.0**:
 
 ## Links
 
-- Full dataset and passport: https://sentineldata.com.ua/dataset/alzheimers-counterfactual-twin-cohort
+- Full dataset and passport: https://sentineldata.com.ua/dataset/alzheimers-counterfactual-twin-cohort?utm_source=github&utm_medium=readme&utm_campaign=alzheimers-counterfactual-twin-cohort
 - Zenodo record (DOI): https://doi.org/10.5281/zenodo.24227228
 - OSF: https://doi.org/10.17605/OSF.IO/EPK8Q
 - Kaggle (free sample): https://www.kaggle.com/datasets/corot7b/alzheimers-counterfactual-twin-cohort

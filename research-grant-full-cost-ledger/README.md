@@ -1,7 +1,7 @@
 # Research Grant Full-Cost Ledger — free sample
 
 > **This repository folder contains the technical documentation, validation code and a free evaluation sample (2 of 80 awards (438 of 16,356 expenditure rows)) — not the full dataset.**
-> **Full dataset:** **[sentineldata.com.ua/dataset/research-grant-full-cost-ledger](https://sentineldata.com.ua/dataset/research-grant-full-cost-ledger)**
+> **Full dataset:** **[sentineldata.com.ua/dataset/research-grant-full-cost-ledger](https://sentineldata.com.ua/dataset/research-grant-full-cost-ledger?utm_source=github&utm_medium=readme&utm_campaign=research-grant-full-cost-ledger)**
 
 A synthetic ledger of 80 research grants from five funders (NIH, MRC, Wellcome, Horizon Europe, UKRI): ten linked tables, a daily cash-gap series and a separate answer key of 401 findings. It reproduces how funder rules leave a university out of pocket. 31 of 31 checks passed, one prediction is reported as failed.
 
@@ -236,7 +236,7 @@ Figures computed on the sample are **not** a benchmark of the dataset and should
 
 ## Licensing
 
-This free sample (data, script and notebook) is released under **CC BY-NC 4.0**: non-commercial use is permitted with attribution. The full dataset is sold under a commercial research license; see the [dataset page](https://sentineldata.com.ua/dataset/research-grant-full-cost-ledger) and the [licence terms](https://sentineldata.com.ua/dataset-license).
+This free sample (data, script and notebook) is released under **CC BY-NC 4.0**: non-commercial use is permitted with attribution. The full dataset is sold under a commercial research license; see the [dataset page](https://sentineldata.com.ua/dataset/research-grant-full-cost-ledger?utm_source=github&utm_medium=readme&utm_campaign=research-grant-full-cost-ledger) and the [licence terms](https://sentineldata.com.ua/dataset-license).
 
 ## Citation
 
@@ -244,7 +244,7 @@ This free sample (data, script and notebook) is released under **CC BY-NC 4.0**:
 
 ## Links
 
-- Full dataset and passport: https://sentineldata.com.ua/dataset/research-grant-full-cost-ledger
+- Full dataset and passport: https://sentineldata.com.ua/dataset/research-grant-full-cost-ledger?utm_source=github&utm_medium=readme&utm_campaign=research-grant-full-cost-ledger
 - Zenodo record (DOI): https://doi.org/10.5281/zenodo.24090703
 - OSF: https://doi.org/10.17605/OSF.IO/EDY2H
 - Harvard Dataverse: https://doi.org/10.7910/DVN/S1X0HL

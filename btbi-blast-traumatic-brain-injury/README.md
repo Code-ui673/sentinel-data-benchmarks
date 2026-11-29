@@ -1,7 +1,7 @@
 # bTBI — Blast Traumatic Brain Injury in Blast-Exposed Service Members — free sample
 
 > **This repository folder contains the technical documentation, validation code and a free evaluation sample (500 of 20,000 subjects) — not the full dataset.**
-> **Full dataset:** **[sentineldata.com.ua/dataset/btbi-blast-traumatic-brain-injury](https://sentineldata.com.ua/dataset/btbi-blast-traumatic-brain-injury)**
+> **Full dataset:** **[sentineldata.com.ua/dataset/btbi-blast-traumatic-brain-injury](https://sentineldata.com.ua/dataset/btbi-blast-traumatic-brain-injury?utm_source=github&utm_medium=readme&utm_campaign=btbi-blast-traumatic-brain-injury)**
 
 20,000 synthetic blast-exposed service members: acute injury severity (GCS, LOC/AOC/PTA, CT imaging — Marshall/Rotterdam), serial MACE-2/ImPACT/VOMS cognitive testing, and 6-12 month PTSD, sleep, headache and functional outcomes (540,000 longitudinal rows), mapped to OMOP CDM v5.4. 105/133 parameters VERIFIED against 75 sources; 112/112 validation checks passed; baseline recovery model AUC 0.72 sits inside the published real-data range. Free sample included.
 
@@ -229,7 +229,7 @@ Figures computed on the sample are **not** a benchmark of the dataset and should
 
 ## Licensing
 
-This free sample (data, script and notebook) is released under **CC BY-NC 4.0**: non-commercial use is permitted with attribution. The full dataset is sold under a commercial research license; see the [dataset page](https://sentineldata.com.ua/dataset/btbi-blast-traumatic-brain-injury) and the [licence terms](https://sentineldata.com.ua/dataset-license).
+This free sample (data, script and notebook) is released under **CC BY-NC 4.0**: non-commercial use is permitted with attribution. The full dataset is sold under a commercial research license; see the [dataset page](https://sentineldata.com.ua/dataset/btbi-blast-traumatic-brain-injury?utm_source=github&utm_medium=readme&utm_campaign=btbi-blast-traumatic-brain-injury) and the [licence terms](https://sentineldata.com.ua/dataset-license).
 
 ## Citation
 
@@ -237,6 +237,6 @@ This free sample (data, script and notebook) is released under **CC BY-NC 4.0**:
 
 ## Links
 
-- Full dataset and passport: https://sentineldata.com.ua/dataset/btbi-blast-traumatic-brain-injury
+- Full dataset and passport: https://sentineldata.com.ua/dataset/btbi-blast-traumatic-brain-injury?utm_source=github&utm_medium=readme&utm_campaign=btbi-blast-traumatic-brain-injury
 - Zenodo record (DOI): https://doi.org/10.5281/zenodo.23659677
 - OSF: https://doi.org/10.17605/OSF.IO/HJCSE

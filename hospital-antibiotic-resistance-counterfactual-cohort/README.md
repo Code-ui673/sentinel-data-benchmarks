@@ -1,7 +1,7 @@
 # Hospital Antibiotic Resistance Counterfactual Cohort — free sample
 
 > **This folder contains the technical documentation, the validation code and a free evaluation sample (500 of 10,000 patients, scenarios S10/S13/S16, all six policy worlds) — not the full dataset.**
-> **Full dataset (10,000 patients, 26 scenarios, 10 linked tables):** **[sentineldata.com.ua/dataset/hospital-antibiotic-resistance-counterfactual-cohort](https://sentineldata.com.ua/dataset/hospital-antibiotic-resistance-counterfactual-cohort)**
+> **Full dataset (10,000 patients, 26 scenarios, 10 linked tables):** **[sentineldata.com.ua/dataset/hospital-antibiotic-resistance-counterfactual-cohort](https://sentineldata.com.ua/dataset/hospital-antibiotic-resistance-counterfactual-cohort?utm_source=github&utm_medium=readme&utm_campaign=hospital-antibiotic-resistance-counterfactual-cohort)**
 
 Ten thousand synthetic adult patients are admitted to a hospital ward and treated with piperacillin-tazobactam for a resistant gram-negative organism. Each patient is then lived **six times**: once under standard practice, and five more times under different stewardship and dosing policies, with the same body and the same random numbers every time. The share of each patient's resistance acquisition that any given policy actually prevents is a number no real ward can ever measure, because one patient only ever lives one policy. This dataset gives you that number directly, by giving you the same patient twice. The hidden truth (true acquisition day, 24-hour drug exposure, strain burdens, true kidney clearance) is stored next to the noisy observed clinical record, so you train on what a ward's infection-control team would actually have and score against what really happened.
 
@@ -88,11 +88,11 @@ python validation/benchmark_script.py sample/data benchmark_results_sample.parqu
 - **The forecast benchmark leans on persistent carriage** in this disease model; the headline AUCs would likely be lower if carriage could clear, as it sometimes does on a real ward.
 - **Three source conflicts, resolved and documented rather than averaged:** the direction of the clearance-estimate bias, the strength of the invasive-device odds ratio, and in-hospital versus 90-day mortality all had conflicting published values. Each choice, and its effect on the benchmark, is in the passport with a sensitivity table.
 - **Admission risk-factor prevalences (prior antibiotic course, invasive device, transfer, surgery) are design choices**, not measured for a general ward; their *effects* (odds ratios) are published, their *prevalence* is not.
-- Full list and rationale: the [dataset page](https://sentineldata.com.ua/dataset/hospital-antibiotic-resistance-counterfactual-cohort) and the validation report.
+- Full list and rationale: the [dataset page](https://sentineldata.com.ua/dataset/hospital-antibiotic-resistance-counterfactual-cohort?utm_source=github&utm_medium=readme&utm_campaign=hospital-antibiotic-resistance-counterfactual-cohort) and the validation report.
 
 ## Licensing
 
-This free sample (data, script and notebook) is released under **CC BY-NC 4.0**: non-commercial use permitted with attribution. The full 10,000-patient dataset is sold under a commercial research license; see the [dataset page](https://sentineldata.com.ua/dataset/hospital-antibiotic-resistance-counterfactual-cohort) and the [licence terms](https://sentineldata.com.ua/dataset-license).
+This free sample (data, script and notebook) is released under **CC BY-NC 4.0**: non-commercial use permitted with attribution. The full 10,000-patient dataset is sold under a commercial research license; see the [dataset page](https://sentineldata.com.ua/dataset/hospital-antibiotic-resistance-counterfactual-cohort?utm_source=github&utm_medium=readme&utm_campaign=hospital-antibiotic-resistance-counterfactual-cohort) and the [licence terms](https://sentineldata.com.ua/dataset-license).
 
 ## Citation
 
@@ -100,7 +100,7 @@ This free sample (data, script and notebook) is released under **CC BY-NC 4.0**:
 
 ## Links
 
-- Full dataset and passport: https://sentineldata.com.ua/dataset/hospital-antibiotic-resistance-counterfactual-cohort
+- Full dataset and passport: https://sentineldata.com.ua/dataset/hospital-antibiotic-resistance-counterfactual-cohort?utm_source=github&utm_medium=readme&utm_campaign=hospital-antibiotic-resistance-counterfactual-cohort
 - Zenodo record (DOI): https://doi.org/10.5281/zenodo.24248664
 - OSF: https://doi.org/10.17605/OSF.IO/59FXM
 - Kaggle (free sample): https://www.kaggle.com/datasets/corot7b/antibiotic-resistance-counterfactual-cohort

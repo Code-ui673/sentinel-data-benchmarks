@@ -1,7 +1,7 @@
 # Post-Landing Orthostatic Intolerance Dataset — free sample
 
 > **This repository contains the full technical documentation and a free evaluation sample (32 of 10,000 subjects) — not the full dataset.**
-> **Full dataset (10,000 subjects, 10 linked tables):** **[sentineldata.com.ua/dataset/post-landing-orthostatic-intolerance](https://sentineldata.com.ua/dataset/post-landing-orthostatic-intolerance)**
+> **Full dataset (10,000 subjects, 10 linked tables):** **[sentineldata.com.ua/dataset/post-landing-orthostatic-intolerance](https://sentineldata.com.ua/dataset/post-landing-orthostatic-intolerance?utm_source=github&utm_medium=readme&utm_campaign=post-landing-orthostatic-intolerance)**
 
 10,000 virtual astronauts, 10-minute head-up tilt test immediately after landing, mechanistic cardiovascular simulation (Ursino-Magosso variant). Noisy monitor observations, unobserved ground-truth physiology, paired factual/counterfactual outcomes, four countermeasure arms. Built for orthostatic-intolerance (OI) classification, hemodynamic monitoring research and countermeasure evaluation.
 
@@ -42,11 +42,11 @@ The full dataset additionally ships `population_timeseries_summary`, `countermea
 - Compression-garment and LBNP countermeasure arms are modelled descriptively — no quantitative hemodynamic effect is applied; don't use them to evaluate countermeasure efficacy.
 - No cerebral autoregulation component; presyncope triggers on a MAP threshold alone.
 - No numerical cross-validation against the Heldt CVSim (PhysioNet) reference implementation.
-- Full list and rationale: see the [full dataset page](https://sentineldata.com.ua/dataset/post-landing-orthostatic-intolerance), section "Known Limitations".
+- Full list and rationale: see the [full dataset page](https://sentineldata.com.ua/dataset/post-landing-orthostatic-intolerance?utm_source=github&utm_medium=readme&utm_campaign=post-landing-orthostatic-intolerance), section "Known Limitations".
 
 ## Licensing
 
-This free sample (data + script + notebook) is released under **CC BY-NC 4.0** — non-commercial use permitted with attribution. The full 10,000-subject dataset is sold under a commercial research license; see the [dataset page](https://sentineldata.com.ua/dataset/post-landing-orthostatic-intolerance) and [licence terms](https://sentineldata.com.ua/dataset-license).
+This free sample (data + script + notebook) is released under **CC BY-NC 4.0** — non-commercial use permitted with attribution. The full 10,000-subject dataset is sold under a commercial research license; see the [dataset page](https://sentineldata.com.ua/dataset/post-landing-orthostatic-intolerance?utm_source=github&utm_medium=readme&utm_campaign=post-landing-orthostatic-intolerance) and [licence terms](https://sentineldata.com.ua/dataset-license).
 
 ## Citation
 
@@ -54,6 +54,6 @@ This free sample (data + script + notebook) is released under **CC BY-NC 4.0** �
 
 ## Links
 
-- Full dataset & passport: https://sentineldata.com.ua/dataset/post-landing-orthostatic-intolerance
+- Full dataset & passport: https://sentineldata.com.ua/dataset/post-landing-orthostatic-intolerance?utm_source=github&utm_medium=readme&utm_campaign=post-landing-orthostatic-intolerance
 - Zenodo record (DOI): https://doi.org/10.5281/zenodo.23816244
 - OSF mirror: https://doi.org/10.17605/OSF.IO/XF6ZS

@@ -1,7 +1,7 @@
 # Patient Liability & Financial Assistance Ledger — free sample
 
 > **This repository folder contains the technical documentation, validation code and a free evaluation sample (250 of 5,000 hospital accounts) — not the full dataset.**
-> **Full dataset:** **[sentineldata.com.ua/dataset/patient-liability-financial-assistance-ledger](https://sentineldata.com.ua/dataset/patient-liability-financial-assistance-ledger)**
+> **Full dataset:** **[sentineldata.com.ua/dataset/patient-liability-financial-assistance-ledger](https://sentineldata.com.ua/dataset/patient-liability-financial-assistance-ledger?utm_source=github&utm_medium=readme&utm_campaign=patient-liability-financial-assistance-ledger)**
 
 A synthetic ledger of 5,000 hospital accounts walked through the financial-assistance cascade: six linked tables, four planted processing errors in 18.6% of accounts, and a per-account answer key with the correct and the actual patient liability.
 
@@ -222,7 +222,7 @@ Figures computed on the sample are **not** a benchmark of the dataset and should
 
 ## Licensing
 
-This free sample (data, script and notebook) is released under **CC BY-NC 4.0**: non-commercial use is permitted with attribution. The full dataset is sold under a commercial research license; see the [dataset page](https://sentineldata.com.ua/dataset/patient-liability-financial-assistance-ledger) and the [licence terms](https://sentineldata.com.ua/dataset-license).
+This free sample (data, script and notebook) is released under **CC BY-NC 4.0**: non-commercial use is permitted with attribution. The full dataset is sold under a commercial research license; see the [dataset page](https://sentineldata.com.ua/dataset/patient-liability-financial-assistance-ledger?utm_source=github&utm_medium=readme&utm_campaign=patient-liability-financial-assistance-ledger) and the [licence terms](https://sentineldata.com.ua/dataset-license).
 
 ## Citation
 
@@ -230,7 +230,7 @@ This free sample (data, script and notebook) is released under **CC BY-NC 4.0**:
 
 ## Links
 
-- Full dataset and passport: https://sentineldata.com.ua/dataset/patient-liability-financial-assistance-ledger
+- Full dataset and passport: https://sentineldata.com.ua/dataset/patient-liability-financial-assistance-ledger?utm_source=github&utm_medium=readme&utm_campaign=patient-liability-financial-assistance-ledger
 - Zenodo record (DOI): https://doi.org/10.5281/zenodo.24159846
 - OSF: https://doi.org/10.17605/OSF.IO/EAM5C
 - Figshare: https://doi.org/10.6084/m9.figshare.34993918

@@ -1,6 +1,6 @@
 # Psychiatric Relapse Digital Phenotype Trajectories: Synthetic Time Series + Generator: free sample
 
-**This folder holds only the free sample (200 of 5,000 episodes), the shipped benchmark script with its published results, and a notebook that checks the sample.** The full package (dataset, generator, manual) is sold at https://sentineldata.com.ua/dataset/psychiatric-relapse-digital-phenotype-synthetic-time-series-generator
+**This folder holds only the free sample (200 of 5,000 episodes), the shipped benchmark script with its published results, and a notebook that checks the sample.** The full package (dataset, generator, manual) is sold at https://sentineldata.com.ua/dataset/psychiatric-relapse-digital-phenotype-synthetic-time-series-generator?utm_source=github&utm_medium=readme&utm_campaign=psychiatric-relapse-digital-phenotype-synthetic-time-series-generator
 
 **DOI (Zenodo record with documentation):** https://doi.org/10.5281/zenodo.24627361
 
@@ -286,5 +286,5 @@ Code Sentinel Data, Chekerskyi, M. (2026). Psychiatric Relapse Digital Phenotype
 
 ## Links
 
-- Product page: https://sentineldata.com.ua/dataset/psychiatric-relapse-digital-phenotype-synthetic-time-series-generator
+- Product page: https://sentineldata.com.ua/dataset/psychiatric-relapse-digital-phenotype-synthetic-time-series-generator?utm_source=github&utm_medium=readme&utm_campaign=psychiatric-relapse-digital-phenotype-synthetic-time-series-generator
 - Zenodo: https://doi.org/10.5281/zenodo.24627361

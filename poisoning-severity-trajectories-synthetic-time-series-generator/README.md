@@ -1,6 +1,6 @@
 # Poisoning Severity Trajectories: Synthetic Time Series + Generator: free sample
 
-**This folder holds only the free sample (300 of 20,000 episodes), the shipped benchmark script and a notebook that checks the sample.** The full package (dataset, generator, tests, benchmark, manuals) is sold at https://sentineldata.com.ua/dataset/poisoning-severity-trajectories-synthetic-time-series-generator
+**This folder holds only the free sample (300 of 20,000 episodes), the shipped benchmark script and a notebook that checks the sample.** The full package (dataset, generator, tests, benchmark, manuals) is sold at https://sentineldata.com.ua/dataset/poisoning-severity-trajectories-synthetic-time-series-generator?utm_source=github&utm_medium=readme&utm_campaign=poisoning-severity-trajectories-synthetic-time-series-generator
 
 **DOI (Zenodo record with documentation):** https://doi.org/10.5281/zenodo.24624435
 
@@ -300,5 +300,5 @@ Code Sentinel Data, Chekerskyi, M. (2026). Poisoning Severity Trajectories: Synt
 
 ## Links
 
-- Product page: https://sentineldata.com.ua/dataset/poisoning-severity-trajectories-synthetic-time-series-generator
+- Product page: https://sentineldata.com.ua/dataset/poisoning-severity-trajectories-synthetic-time-series-generator?utm_source=github&utm_medium=readme&utm_campaign=poisoning-severity-trajectories-synthetic-time-series-generator
 - Zenodo: https://doi.org/10.5281/zenodo.24624435

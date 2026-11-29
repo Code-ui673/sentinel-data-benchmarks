@@ -1,7 +1,7 @@
 # EVA Decompression Sickness Risk Dataset — free sample
 
 > **This repository folder contains the technical documentation, validation code and a free evaluation sample (40 of 10,000 subjects (120 subject-branch rows)) — not the full dataset.**
-> **Full dataset:** **[sentineldata.com.ua/dataset/eva-dcs-risk](https://sentineldata.com.ua/dataset/eva-dcs-risk)**
+> **Full dataset:** **[sentineldata.com.ua/dataset/eva-dcs-risk](https://sentineldata.com.ua/dataset/eva-dcs-risk?utm_source=github&utm_medium=readme&utm_campaign=eva-dcs-risk)**
 
 10,000 synthetic EVA crew members each evaluated under all three exposure branches of the Conkin 2017 calibration study — with a true within-subject counterfactual on every subject. Includes minute-by-minute tissue nitrogen kinetics, VGE grade outcomes, and DCS diagnoses generated from a calibrated Haldane nitrogen-washout model.
 
@@ -132,7 +132,7 @@ Figures computed on the sample are **not** a benchmark of the dataset and should
 
 ## Licensing
 
-This free sample (data, script and notebook) is released under **CC BY-NC 4.0**: non-commercial use is permitted with attribution. The full dataset is sold under a commercial research license; see the [dataset page](https://sentineldata.com.ua/dataset/eva-dcs-risk) and the [licence terms](https://sentineldata.com.ua/dataset-license).
+This free sample (data, script and notebook) is released under **CC BY-NC 4.0**: non-commercial use is permitted with attribution. The full dataset is sold under a commercial research license; see the [dataset page](https://sentineldata.com.ua/dataset/eva-dcs-risk?utm_source=github&utm_medium=readme&utm_campaign=eva-dcs-risk) and the [licence terms](https://sentineldata.com.ua/dataset-license).
 
 ## Citation
 
@@ -140,6 +140,6 @@ This free sample (data, script and notebook) is released under **CC BY-NC 4.0**:
 
 ## Links
 
-- Full dataset and passport: https://sentineldata.com.ua/dataset/eva-dcs-risk
+- Full dataset and passport: https://sentineldata.com.ua/dataset/eva-dcs-risk?utm_source=github&utm_medium=readme&utm_campaign=eva-dcs-risk
 - Zenodo record (DOI): https://doi.org/10.5281/zenodo.23840239
 - OSF: https://doi.org/10.17605/OSF.IO/TB458

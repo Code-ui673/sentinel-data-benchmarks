@@ -1,7 +1,7 @@
 # ORBIT-PK: THREE-DRUG SPACEFLIGHT PK CALIBRATED — free sample
 
 > **This repository folder contains the technical documentation, validation code and a free evaluation sample (600 of 105,000 subjects, 100 per group) — not the full dataset.**
-> **Full dataset:** **[sentineldata.com.ua/dataset/orbit-pk-three-drug-spaceflight-pk-calibrated](https://sentineldata.com.ua/dataset/orbit-pk-three-drug-spaceflight-pk-calibrated)**
+> **Full dataset:** **[sentineldata.com.ua/dataset/orbit-pk-three-drug-spaceflight-pk-calibrated](https://sentineldata.com.ua/dataset/orbit-pk-three-drug-spaceflight-pk-calibrated?utm_source=github&utm_medium=readme&utm_campaign=orbit-pk-three-drug-spaceflight-pk-calibrated)**
 
 105,000 simulated adults on three real drugs (acetaminophen, scopolamine, zolpidem), oral and transdermal patch, with a flight arm calibrated against the real in-flight studies that exist for each drug. Six Parquet tables put exact noise-free PK parameters next to noisy 12-point concentration curves. 41 of 41 structural checks passed, and the literature benchmark publishes its two failures.
 
@@ -258,7 +258,7 @@ Figures computed on the sample are **not** a benchmark of the dataset and should
 
 ## Licensing
 
-This free sample (data, script and notebook) is released under **CC BY-NC 4.0**: non-commercial use is permitted with attribution. The full dataset is sold under a commercial research license; see the [dataset page](https://sentineldata.com.ua/dataset/orbit-pk-three-drug-spaceflight-pk-calibrated) and the [licence terms](https://sentineldata.com.ua/dataset-license).
+This free sample (data, script and notebook) is released under **CC BY-NC 4.0**: non-commercial use is permitted with attribution. The full dataset is sold under a commercial research license; see the [dataset page](https://sentineldata.com.ua/dataset/orbit-pk-three-drug-spaceflight-pk-calibrated?utm_source=github&utm_medium=readme&utm_campaign=orbit-pk-three-drug-spaceflight-pk-calibrated) and the [licence terms](https://sentineldata.com.ua/dataset-license).
 
 ## Citation
 
@@ -266,7 +266,7 @@ This free sample (data, script and notebook) is released under **CC BY-NC 4.0**:
 
 ## Links
 
-- Full dataset and passport: https://sentineldata.com.ua/dataset/orbit-pk-three-drug-spaceflight-pk-calibrated
+- Full dataset and passport: https://sentineldata.com.ua/dataset/orbit-pk-three-drug-spaceflight-pk-calibrated?utm_source=github&utm_medium=readme&utm_campaign=orbit-pk-three-drug-spaceflight-pk-calibrated
 - Zenodo record (DOI): https://doi.org/10.5281/zenodo.24018154
 - OSF: https://doi.org/10.17605/OSF.IO/HKNU8
 - Harvard Dataverse: https://doi.org/10.7910/DVN/REUM3L

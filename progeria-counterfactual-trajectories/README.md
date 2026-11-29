@@ -1,7 +1,7 @@
 # Progeria Counterfactual Trajectories: free sample
 
 > **This folder contains the technical documentation, the validation code and a free evaluation sample (200 of the 10,000 children, every table of the full dataset). It is not the full dataset.**
-> **Full dataset (10,000 children, 6 treatment worlds, 8 Parquet tables):** **[sentineldata.com.ua/dataset/progeria-counterfactual-trajectories](https://sentineldata.com.ua/dataset/progeria-counterfactual-trajectories)**
+> **Full dataset (10,000 children, 6 treatment worlds, 8 Parquet tables):** **[sentineldata.com.ua/dataset/progeria-counterfactual-trajectories](https://sentineldata.com.ua/dataset/progeria-counterfactual-trajectories?utm_source=github&utm_medium=readme&utm_campaign=progeria-counterfactual-trajectories)**
 
 Progeria makes children age far too fast, and only a few dozen are alive at any moment, so nobody can run a trial with many arms or watch the same child once with a drug and once without. This dataset builds that missing view. It holds 10,000 invented children with Hutchinson-Gilford progeria, and each one lives six times: untreated, with lonafarnib from the usual age, with lonafarnib from diagnosis, with lonafarnib plus everolimus, and with a progerin-lowering treatment started at diagnosis or at twelve years. The body and the random numbers are the same in all six lives, so the difference between two lives is the treatment and nothing else.
 
@@ -80,11 +80,11 @@ python validation/benchmark_script.py sample benchmark_results_sample.parquet
 - **Classic mutation only.** Non-classic forms and progeroid laminopathies are not modelled.
 - **Randomised in silico.** The factual world is independent of every hidden variable, so there is no confounding here. Real non-randomised comparisons are biased more strongly.
 - **Horizon and censoring.** Observation stops at 20 years and truth at 40.
-- Full list and rationale: the [dataset page](https://sentineldata.com.ua/dataset/progeria-counterfactual-trajectories) and the validation report.
+- Full list and rationale: the [dataset page](https://sentineldata.com.ua/dataset/progeria-counterfactual-trajectories?utm_source=github&utm_medium=readme&utm_campaign=progeria-counterfactual-trajectories) and the validation report.
 
 ## Licensing
 
-This free sample (data, script and notebook) is released under **CC BY-NC 4.0**: non-commercial use permitted with attribution. The full 10,000-child dataset is sold under a commercial research license; see the [dataset page](https://sentineldata.com.ua/dataset/progeria-counterfactual-trajectories) and the [licence terms](https://sentineldata.com.ua/dataset-license).
+This free sample (data, script and notebook) is released under **CC BY-NC 4.0**: non-commercial use permitted with attribution. The full 10,000-child dataset is sold under a commercial research license; see the [dataset page](https://sentineldata.com.ua/dataset/progeria-counterfactual-trajectories?utm_source=github&utm_medium=readme&utm_campaign=progeria-counterfactual-trajectories) and the [licence terms](https://sentineldata.com.ua/dataset-license).
 
 ## Citation
 
@@ -92,6 +92,6 @@ This free sample (data, script and notebook) is released under **CC BY-NC 4.0**:
 
 ## Links
 
-- Full dataset and passport: https://sentineldata.com.ua/dataset/progeria-counterfactual-trajectories
+- Full dataset and passport: https://sentineldata.com.ua/dataset/progeria-counterfactual-trajectories?utm_source=github&utm_medium=readme&utm_campaign=progeria-counterfactual-trajectories
 - Zenodo record (DOI): https://doi.org/10.5281/zenodo.24352098
 - Kaggle (free sample): https://www.kaggle.com/datasets/corot7b/progeria-counterfactual-trajectories

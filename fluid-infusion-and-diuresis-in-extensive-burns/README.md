@@ -1,7 +1,7 @@
 # Fluid infusion and diuresis in extensive burns — free sample
 
 > **This folder contains the validation materials, the published benchmark results and a free evaluation sample (300 of 10,000 scenarios) — not the full dataset.**
-> **Full dataset (10,000 synthetic burn scenarios, 5 linked tables):** **[sentineldata.com.ua/dataset/fluid-infusion-and-diuresis-in-extensive-burns](https://sentineldata.com.ua/dataset/fluid-infusion-and-diuresis-in-extensive-burns)**
+> **Full dataset (10,000 synthetic burn scenarios, 5 linked tables):** **[sentineldata.com.ua/dataset/fluid-infusion-and-diuresis-in-extensive-burns](https://sentineldata.com.ua/dataset/fluid-infusion-and-diuresis-in-extensive-burns?utm_source=github&utm_medium=readme&utm_campaign=fluid-infusion-and-diuresis-in-extensive-burns)**
 
 **DOI (Zenodo):** [10.5281/zenodo.24598472](https://doi.org/10.5281/zenodo.24598472)
 **Also archived:** [Kaggle (free sample)](https://www.kaggle.com/datasets/corot7b/fluid-infusion-and-diuresis-in-extensive-burns) · [Hugging Face (DOI 10.57967/hf/11901)](https://doi.org/10.57967/hf/11901)
@@ -266,7 +266,7 @@ Code Sentinel Data, Chekerskyi, M. (2026). Fluid infusion and diuresis in extens
 
 ## Links
 
-- **Full dataset:** https://sentineldata.com.ua/dataset/fluid-infusion-and-diuresis-in-extensive-burns
+- **Full dataset:** https://sentineldata.com.ua/dataset/fluid-infusion-and-diuresis-in-extensive-burns?utm_source=github&utm_medium=readme&utm_campaign=fluid-infusion-and-diuresis-in-extensive-burns
 - **Zenodo DOI:** https://doi.org/10.5281/zenodo.24598472
 - **Hugging Face DOI:** https://doi.org/10.57967/hf/11901
 - **Kaggle:** https://www.kaggle.com/datasets/corot7b/fluid-infusion-and-diuresis-in-extensive-burns
