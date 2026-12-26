@@ -26,10 +26,14 @@ Each dataset lives in its own folder: a free row-level sample, the exact validat
 | Poisoning Severity Trajectories: Synthetic Time Series + Generator | [`poisoning-severity-trajectories-synthetic-time-series-generator/`](poisoning-severity-trajectories-synthetic-time-series-generator/) | [sentineldata.com.ua/dataset/poisoning-severity-trajectories-synthetic-time-series-generator](https://sentineldata.com.ua/dataset/poisoning-severity-trajectories-synthetic-time-series-generator?utm_source=github&utm_medium=readme&utm_campaign=poisoning-severity-trajectories-synthetic-time-series-generator) |
 | Psychiatric Relapse Digital Phenotype Trajectories: Synthetic Time Series + Generator | [`psychiatric-relapse-digital-phenotype-synthetic-time-series-generator/`](psychiatric-relapse-digital-phenotype-synthetic-time-series-generator/) | [sentineldata.com.ua/dataset/psychiatric-relapse-digital-phenotype-synthetic-time-series-generator](https://sentineldata.com.ua/dataset/psychiatric-relapse-digital-phenotype-synthetic-time-series-generator?utm_source=github&utm_medium=readme&utm_campaign=psychiatric-relapse-digital-phenotype-synthetic-time-series-generator) |
 
+## Software
+
+[Code Sentinel Data Factory](code-sentinel-data-factory/) is a Windows program with 39 generators of synthetic clinical datasets. The folder holds its passport and generator catalogue; the free demonstration version is on the [program page](https://sentineldata.com.ua/generators?utm_source=github&utm_medium=readme&utm_campaign=csdf). DOI: [10.5281/zenodo.25666497](https://doi.org/10.5281/zenodo.25666497).
+
 ## Status
 
 All data here is **synthetic** — generated from published disease/physiology models, not derived from real patient records. See each dataset's own README for its specific generation methodology, validation results and limitations.
 
 ## License
 
-Code and samples in this repository are released under **CC BY-NC 4.0** unless a dataset folder states otherwise.
+Code, samples and documentation in this repository are released under **CC BY-NC 4.0** unless a folder states otherwise. The Code Sentinel Data Factory program is covered by its own licence agreement.
