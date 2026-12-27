@@ -53,7 +53,7 @@ The demo contains all 39 generators and needs no licence. Size parameters are li
 
 ## Status and licences
 
-Version 1.0 is in final testing. Licence sales open on release: commercial 2,900 USD, academic 590 USD, one computer, perpetual. Builds with selected generators only are quoted on request.
+Version 1.0 is in final testing. Licence sales open on release: commercial and academic licences, one computer, perpetual. Prices are published on sentineldata.com.ua. Builds with selected generators only are quoted on request.
 
 ## Limits of the data
 
