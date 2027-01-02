@@ -1,0 +1,5 @@
+protocol,dose_g_m2,infusion_h,leucovorin_start_h,leucovorin_dose_mg_m2,leucovorin_interval_h,leucovorin_n_doses,hydration_rate_ml_m2_h,hydration_escalated_ml_m2_h,urine_ph_target
+standard_adult,12.0,4.0,24.0,10.0,6.0,10,125.0,200.0,7.0-8.0
+standard_pediatric,5.0,24.0,42.0,15.0,6.0,10,125.0,200.0,7.0-8.0
+high_dose_osteosarcoma,12.0,4.0,24.0,15.0,6.0,10,125.0,200.0,7.0-8.0
+very_high_dose,33.6,4.0,24.0,10.0,6.0,10,125.0,200.0,7.0-8.0

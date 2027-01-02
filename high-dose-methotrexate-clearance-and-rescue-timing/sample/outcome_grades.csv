@@ -1,0 +1,10 @@
+outcome,grade,criterion,unit,source
+delayed_elimination,yes,C_48h > 1.0 OR C_72h >= 0.2,umol/L,doi 10.3389/fphar.2025.1662718
+aki_stage_1,KDIGO 1,creatinine rise >= 0.3 within 48h,mg/dL,KDIGO 2012
+aki_stage_2,KDIGO 2,creatinine rise >= 2x baseline,fold,KDIGO 2012
+aki_stage_3,KDIGO 3,creatinine rise >= 3x baseline OR >= 4.0,mg/dL,KDIGO 2012
+toxicity_risk,high,C_24h >= 75,umol/L,doi 10.1007/s00280-025-04750-3
+rebound_post_glucarpidase,yes,C >= 2x nadir AND C > nadir + 1.0,umol/L,doi 10.1080/17474086.2026.2643326
+leucovorin_escalation_tier1,tier1,C >= 5.0,umol/L,FDA prescribing information
+leucovorin_escalation_tier2,tier2,C >= 10.0,umol/L,FDA prescribing information
+leucovorin_escalation_tier3,tier3,C >= 20.0,umol/L,FDA prescribing information

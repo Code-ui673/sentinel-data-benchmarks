@@ -1,0 +1,5 @@
+schedule,times_h,description
+standard,"24,42,48,66,72,96",Standard clinical protocol at 24h 42h 48h 66h 72h 96h post-infusion start
+intensive,"6,12,18,24,30,36,42,48,54,60,66,72,84,96,120,144",Intensive monitoring every 6h first 72h then 12-24h
+sparse,"24,48,72",Minimum three-point protocol
+rich,"4,6,8,12,18,24,30,36,42,48,54,60,66,72,80,88,96,108,120,144,168",Rich sampling for PK model building

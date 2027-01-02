@@ -1,0 +1,47 @@
+About Apache Parquet Format
+===========================
+
+The data files in this package are stored in Apache Parquet format,
+a columnar storage format widely used in data science and healthcare
+informatics.
+
+How to Open Parquet Files
+-------------------------
+
+Python (recommended):
+  pip install pandas pyarrow
+
+  import pandas as pd
+  df = pd.read_parquet("patients.parquet")
+  print(df.head())
+
+R:
+  install.packages("arrow")
+  library(arrow)
+  df <- read_parquet("patients.parquet")
+  head(df)
+
+Julia:
+  using Parquet2, DataFrames
+  df = DataFrame(Parquet2.Dataset("patients.parquet"))
+
+DuckDB (SQL interface):
+  SELECT * FROM 'patients.parquet' LIMIT 10;
+
+Apache Spark:
+  df = spark.read.parquet("patients.parquet")
+
+Parquet Viewer (GUI):
+  - Tad (free, Windows/Mac/Linux): https://www.tadviewer.com
+  - ParquetViewer (Windows): search "ParquetViewer" on GitHub
+
+Why Parquet?
+------------
+- Columnar storage means reading only the columns you need, which is
+  much faster for analytical queries on wide tables.
+- Built-in compression reduces file size by 50-90% compared to CSV
+  while preserving full numeric precision.
+- Schema is embedded in the file, so column names and types are always
+  available without a separate metadata file.
+- Supported natively by pandas, R arrow, Spark, DuckDB, Polars, and
+  most modern data tools.

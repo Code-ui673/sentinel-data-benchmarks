@@ -1,0 +1,50 @@
+{
+  "about_parquet_format.txt": {
+    "sha256": "88557130ddf2d33fe858c07963d944de19d099e7eaf9982fddf996e688938f31",
+    "bytes": 1337
+  },
+  "dosing_protocols.csv": {
+    "sha256": "61c47b9526f4f9883f53f0dd924f19cb7dbc7179041dbc4a2de65e8f822ddece",
+    "bytes": 435
+  },
+  "outcome_grades.csv": {
+    "sha256": "43ca8ea404240b992e67d3cdd6df91fd412711d5609a596845a87a9627eb4b81",
+    "bytes": 752
+  },
+  "sample_interventions.parquet": {
+    "sha256": "898f273946f7badbb32e8ba5939fac1785598b0e7e3bb119a8a6335f34dd05b0",
+    "bytes": 4910
+  },
+  "sample_literature_registry.parquet": {
+    "sha256": "16ae7b39672b5a6cbef7feb7b215d196a9c0616c91ae2d7835ac7ed17ac5f04d",
+    "bytes": 3670
+  },
+  "sample_observed_concentrations.parquet": {
+    "sha256": "2f60290edd8f68a1518704ebd7d063ff6640fc7de2a6cfac70cf74c706fcc14c",
+    "bytes": 15902
+  },
+  "sample_outcomes.parquet": {
+    "sha256": "5f7161a8d7880e12620d56a7f44b6b7a8272a3fa2e51dfa167937a0f23ba5b94",
+    "bytes": 11339
+  },
+  "sample_parameter_audit.parquet": {
+    "sha256": "c5d36f3d6242b45d75ef7239d7da88aef9a134a399fdb470a582c4e82c3a43bd",
+    "bytes": 5264
+  },
+  "sample_patients.parquet": {
+    "sha256": "2a981e81d166abbe6f9e694d7414619191d091fb59f779d5ef85756a7c765b57",
+    "bytes": 18621
+  },
+  "sample_truth_events.parquet": {
+    "sha256": "885f37cea11772078148c78d508eb99df83d8dca649c8d350c91a6b51a98e93b",
+    "bytes": 12990
+  },
+  "sample_truth_trajectories.parquet": {
+    "sha256": "ad7f48379b03fcb8ea8e02c496db636926cd0e21b1a96bdb39a2e90bf5c2efc1",
+    "bytes": 2236041
+  },
+  "sampling_schedules.csv": {
+    "sha256": "d8f3c377a85bf4bc25a74672b9d8e6f29ab1f9faae1dba67a9857fbccd33fcf5",
+    "bytes": 399
+  }
+}
