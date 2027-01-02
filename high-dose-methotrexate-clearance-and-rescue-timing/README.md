@@ -3,7 +3,7 @@
 > **This folder contains the validation materials, the published benchmark results and a free evaluation sample (200 of 20,000 patients, branch A only), not the full dataset.**
 > **Full dataset (20,000 synthetic patients, 4 branches, 8 Parquet tables):** **[sentineldata.com.ua/dataset/high-dose-methotrexate-clearance-and-rescue-timing](https://sentineldata.com.ua/dataset/high-dose-methotrexate-clearance-and-rescue-timing?utm_source=github&utm_medium=readme&utm_campaign=benchmarks)**
 
-**Also archived:** [Kaggle (free sample)](https://www.kaggle.com/datasets/corot7b/high-dose-methotrexate-clearance-and-rescue-timing)
+**Also archived:** [Kaggle (free sample)](https://www.kaggle.com/datasets/corot7b/high-dose-methotrexate-clearance-and-rescue-timing) · [Hugging Face (DOI 10.57967/hf/13082)](https://doi.org/10.57967/hf/13082)
 
 **Status: MODEL-GENERATED / SYNTHETIC.** These are not patient data and not clinical evidence, and they must not be used for dosing or clinical decisions. Leucovorin is a label only in this cohort, so branches A and B are identical.
 
